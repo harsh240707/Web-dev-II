@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+    font-family: "sf pro";
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #000000, #fcfcfc);
+    min-height: 100vh;
+}
+
+.topbar {
+    text-align: center;
+    padding: 20px;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.layout {
+    max-width: 1200px;
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+}
+
+.creator {
+    width: 320px;
+    background: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.creator h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #717171;
+}
+
+.creator input,
+.creator select,
+.creator textarea {
+    padding: 10px;
+    border-radius: 28px;
+    border: 1px solid #767676;
+    outline: none;
+}
+
+.creator textarea {
+    resize: none;
+    height: 80px;
+}
+
+.creator button {
+    padding: 12px;
+    border-radius: 28px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(135deg, #000000, hsla(0, 0%, 0%, 0.564));
+    color: white;
+}
+
+.creator button:hover {
+    opacity: 0.9;
+}
+
+.events {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 28px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.events-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.events-head h2 {
+    color: #717171;
+    font-size: 30px;
+}
+
+#clear {
+    background: #ff1919;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cards {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: linear-gradient(90deg, #55ff0c, #ffffff);
+    padding: 15px;
+    border-radius: 28px;
+    position: relative;
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.card .date {
+    font-size: 13px;
+    font-weight: bold;
+    color: #222;
+}
+
+.badge {
+    display: inline-block;
+    background: #004ebc;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 6px 0;
+}
+
+.remove {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: none;
+    background: #ff1b1b;
+    color: white;
+    cursor: pointer;
+}
+
+.card {
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(111, 111, 111, 0.74);
+}
